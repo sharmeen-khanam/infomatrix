@@ -9,7 +9,7 @@ wheels/
 # Virtual environments
 .venv
 
-# Environment abd tooling
+# Environment and tooling
 .uv-cache/
 
 # Environment variables and secrets
@@ -22,24 +22,24 @@ data/uploads/
 data/chroma_db/
 data/processed/
 
-#Logs
+# Logs
 logs/
-*.logs
+*.log
 
 # Local databases
 *.db 
 *.sqlite3
 
-#Testing and coverage
+# Testing and coverage
 .pytest_cache/
 .coverage
 htmlcov/
 
-#Code quality tools
+# Code quality tools
 .mypy_cache/
 .ruff_cache/
 
-#IDE and operating system files
+# IDE and operating system files
 .vscode/
 .idea/
 .DS_Store
